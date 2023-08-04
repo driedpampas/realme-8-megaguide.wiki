@@ -7,7 +7,7 @@
 - It's completely normal and might be patched in the future. **Press power button to continue**
 
 ### 3. Why am I seeing a `Orange State` warning?
-- That warning is there because you have successfully unlocked the bootloader. If you want to hide it, make sure you are rooted with KSU or Magisk and flash this module [coming soon]()
+- That warning is there because you have successfully unlocked the bootloader. If you want to hide it, make sure you are rooted with KSU or Magisk and flash this module [will be added soon]()
 
 ### 4. I patched my lk, but the phone still says `fastboot_verify_fail`
 - Use local method 
