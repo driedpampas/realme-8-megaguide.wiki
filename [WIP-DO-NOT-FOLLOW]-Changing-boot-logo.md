@@ -13,6 +13,20 @@
 <img src="https://i.imgur.com/lC1tNgI.png" width=700>
 
 ## 4. You will see some prompts. Move the slider up or down until you can see the images clearly. The program will need a few seconds to finish loading. Scroll down on this page to see how they should look.
-<p><img src="https://i.imgur.com/soFZkwG.png"><img src="https://i.imgur.com/gGV4W77.png"><img src="https://i.imgur.com/3yX35I0.png"><img src="https://i.imgur.com/4Hauwjd.png"><img src="https://i.imgur.com/vNHYcZC.png"></p>
+<p><img src="https://i.imgur.com/soFZkwG.png" height=350><img src="https://i.imgur.com/gGV4W77.png" height=350><img src="https://i.imgur.com/3yX35I0.png" height=350><img src="https://i.imgur.com/4Hauwjd.png" height=350><img src="https://i.imgur.com/vNHYcZC.png" height=350></p>
 
-## 5. Right click on the first image and 
+## 5. Once it's done click the folder icon in the bottom-left corner.
+<img src="https://i.imgur.com/938vEwI.png">
+
+## 6. In the folder edit or replace `img1.png`
+<img src="https://i.imgur.com/8Rbt5BJ.png">
+
+## 7. Once finished with the editing, go back to the app and click `Make`. It will take a bit to make the file.
+<img src="https://i.imgur.com/rga03Gy.png">
+
+### It will be finished when you see this
+<img src="https://i.imgur.com/60tBCMA.png">
+
+## 8. Go back to the project folder and scroll until you see `logo.bin`
+<img src="">
+
