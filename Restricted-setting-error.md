@@ -4,4 +4,4 @@
 ## Go into `Settings > Apps > See all apps` find the app, tap the ![](https://lh3.googleusercontent.com/2cJLX70os05-e___sYyMxIa7s8NFhM1uI3_XSgtEipErjDrdEG0TusjZwZmPFaQ_488=w36-h36) and select `Allow restricted settings` (check below if you do not see this)
 <img src="https://i.imgur.com/4pQ8CrZ.png" width=330>
 
-## There have been reports that `Allow restricted settings` do not appear in some custom ROMs. Affected are LineageOS and LeafOS (and more to come soon if needed).
+## There have been reports that `Allow restricted settings` do not appear in some cases. You need to go to `Accesibility` and get the error in the first image and it will appear.
