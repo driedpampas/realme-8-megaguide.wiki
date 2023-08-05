@@ -1,4 +1,4 @@
-# This method makes a backup of entire partitions, so you can restore your base system in case of a brick, irrespective of the data on them. Use GDrive, another service, or transfer your data to a physical media, wherever you feel it is safe.
+# This method makes a backup of entire partitions, so you can restore your base system, irrespective of the data on them. Use GDrive, another service, or transfer your data to a physical media, wherever you feel it is safe.
 
 ## Prerequisites
 - [MTK VCOM drivers](https://ava6.androidfilehost.com/dl/5PIrYVCmpL1yFAC5_5uEHw/1691327543/7161016148664851351/Windows%2B10_MTK%2BVCOM%2BUSB%2BPreloader%2BDrivers.zip)
