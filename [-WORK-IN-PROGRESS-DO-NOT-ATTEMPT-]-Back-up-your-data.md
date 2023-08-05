@@ -1,5 +1,5 @@
 # This method makes a backup of entire partitions, so you can restore your base system in case you want to go back to stock. 
-# Use GDrive, another cloud service, or transfer your personal data to a physical media, wherever you feel it is safe.
+# ❗ PERSONAL DATA IS NOT BACKED UP USING THIS METHOD <BR>Use GDrive, another cloud service, or transfer your personal data to a physical media, wherever you feel it is safe.
 
 ## Prerequisites
 - [USB2SER](https://drive.google.com/file/d/1_SWiU9Ip9-sf8D-7VVIxcfXUpjsKlAdz/view?usp=drive_link)
@@ -11,7 +11,7 @@
 
 ## 2. Run `pip3 install -r requirements.txt` in a cmd in `MTK Client's folder to install all required dependencies. Prepare a folder in which to store backed up partitions.
 
-## 3. Run this command `python mtk rl --skip userdata "<full path to store the backup files>"` (Replace `<full path to store the backup files>` with the path of the folder you made in Step 2)
+## 3. Run this command `python mtk rl --skip userdata "<full path to store the backup files>"` (Replace `<full path to store the backup files>` with the path of the folder you made in Step 2). If you want to back up specific partitions, use this command `python mtk r partition-name partition-name.img` (replace `partition-name` with the partition you want to back up. For example, for `boot` it would be `python mtk r boot boot.img`)
 <img src="https://i.imgur.com/wBPSBxg.png">
 
 ## This is what will show while the backup is running:
@@ -19,3 +19,5 @@
 
 ## 4. After the command finishes, check the folder to make sure the backup was made to the correct location
 <img src="https://i.imgur.com/HL49pJa.png">
+
+# ❗ A preloader file will be backed up. Keep that file as safe as possible, as it's crucial to restoring the software.
