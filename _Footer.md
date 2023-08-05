@@ -1,1 +1,1 @@
-© 2023 [Matt (@driedpampas)](github.com/driedpampas)
+© 2023 [Matt (@driedpampas)](github.com/driedpampas) and [others](add disclaimer)
