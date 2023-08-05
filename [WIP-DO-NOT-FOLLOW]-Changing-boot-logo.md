@@ -2,6 +2,7 @@
 <img src="https://i.imgur.com/W2trsoc.png" height=400>
 
 # Prerequisites
+- [platform-tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 - [Logo Builder](https://drive.google.com/file/d/1_MSwPHimxn72IYRxSiH1QIkFOb3MuMs-/view?usp=sharing)
 - [logo.img](https://drive.google.com/file/d/1dOtqcEptXq0L6GCBZsv3xa1YQSqv_f7M/view?usp=sharing) file
 
@@ -28,5 +29,13 @@
 <img src="https://i.imgur.com/60tBCMA.png">
 
 ## 8. Go back to the project folder and scroll until you see `logo.bin`
-<img src="">
+<img src="https://i.imgur.com/GWYEyvI.png">
+
+## 9. Copy this file to the `platform-tools folder`. Make sure `USB Debugging` is enabled on your device and run the command `adb reboot bootloader`. When your phone shows `fastboot_unlock_verify ok`, run this command `fastboot flash logo logo.bin`. When it finishes run `fastboot reboot` and your phone will restart and show your new boot logo. 
+<img src="https://i.imgur.com/bP8LQBI.png">
+
+# IF you want to REMOVE the CUSTOM BOOT LOGO:
+
+## Download the [logo.img](https://drive.google.com/file/d/1dOtqcEptXq0L6GCBZsv3xa1YQSqv_f7M/view?usp=sharing) file and move it to the `platform-tools` folder. Make sure `USB Debugging` is enabled on your device and run the command `adb reboot bootloader`. When your phone shows `fastboot_unlock_verify ok`, run this command `fastboot flash logo logo.bin`. When it finishes run `fastboot reboot` and your phone will restart and show the original boot logo. 
+
 
