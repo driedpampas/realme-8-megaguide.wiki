@@ -4,3 +4,4 @@ Welcome to the realme-8-megaguide wiki!
 - [FAQ (Frequently Asked Questions)](https://github.com/driedpampas/realme-8-megaguide/wiki/FAQ)
 - [SafetyNet verification (**Rooted devices only**)](https://github.com/driedpampas/realme-8-megaguide/wiki/GPay-giving-errors%3F-Need-SafetyNet-verification-for-another-app%3F)
 - [Unlimited GPhotos backup (**Rooted devices only**)](https://github.com/driedpampas/realme-8-megaguide/wiki/Enable-Unlimited-GPhotos-backup)
+- [Restricted setting error](https://github.com/driedpampas/realme-8-megaguide/wiki/Restricted-setting-error)
