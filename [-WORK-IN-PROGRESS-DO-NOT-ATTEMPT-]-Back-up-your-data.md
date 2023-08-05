@@ -20,4 +20,6 @@
 ## 4. After the command finishes, check the folder to make sure the backup was made to the correct location and that there are *51 files*
 <img src="https://i.imgur.com/HL49pJa.png" width=400>
 
-# ❗ A preloader file will be backed up inside `mtk client` folder. Keep that file as safe as possible, as it's crucial to restoring the firmware .
+# ❗ A preloader file will be backed up inside `mtk client` folder. Keep that file as safe as possible, as it's crucial to restoring the firmware.
+
+# ❗ DO NOT FLASH SOMEONE ELSE'S FIRMWARE FILES
