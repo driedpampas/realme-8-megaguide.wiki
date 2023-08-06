@@ -1,5 +1,5 @@
-# This will modify the boot LOGO that displays BEFORE the boot ANIMATION 
-<img src="https://i.imgur.com/W2trsoc.png" height=400>
+# This will modify the boot LOGO that displays BEFORE the boot ANIMATION (example below)
+<p align="center"><img src="https://i.imgur.com/W2trsoc.png" height=400><img src="https://i.imgur.com/LkN7U9j.png"><img src="https://i.imgur.com/aujxpFw.jpg" height=400></p>
 
 # Prerequisites
 - [platform-tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
