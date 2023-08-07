@@ -39,6 +39,7 @@
 
 ## ADB sideload
 ### 1. Download and copy these files to project folder: [updater-script](https://drive.google.com/file/d/13_QkS4s3rBpwP3hWYQoGXYjD9ftoYFvy/view?usp=drivesdk), [update-binary](https://drive.google.com/uc?id=1UHfDA262JRcx6coWq6sf26fTII8DxFoi&export=download).
+<img src="https://i.imgur.com/cIv2aWz.png">
 
 ### 2. Go back to the app and click `Make`. It will take a bit to make the file.
 <img src="https://i.imgur.com/rga03Gy.png">
@@ -47,7 +48,7 @@
 <img src="https://i.imgur.com/60tBCMA.png">
 
 ### 3. Go back to the project folder and scroll until you see `update.zip`
-<img src="">
+<img src="https://i.imgur.com/c72BIGx.png">
 
 ### 4. Copy this file to the `platform-tools folder`. Make sure `USB Debugging` is enabled on your device and run the command `adb reboot recovery`. When your phone boots into recovery, select `Apply update > Apply from ADB` and run `adb sideload update.zip`. Once finished, in the recovery, go back to `Reboot system now` and your phone will restart and show your new boot logo. 
 
