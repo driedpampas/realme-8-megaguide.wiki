@@ -11,3 +11,5 @@
 
 # 3. Flash the zip file with Magisk Manager or KernelSU and if everything worked you will see
 <img src="https://files.catbox.moe/jnpedt.jpg" height=400>
+
+#### By AshBorn
