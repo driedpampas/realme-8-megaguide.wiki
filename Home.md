@@ -8,5 +8,6 @@ Welcome to the realme-8-megaguide wiki!
 - [Unlimited GPhotos backup (**Rooted devices only**)](https://github.com/driedpampas/realme-8-megaguide/wiki/Enable-Unlimited-GPhotos-backup)
 - [Restricted setting error](https://github.com/driedpampas/realme-8-megaguide/wiki/Restricted-setting-error)
 - [Changing the boot logo](https://github.com/driedpampas/realme-8-megaguide/wiki/Changing-boot-logo)
+- [Changing system fonts](https://github.com/driedpampas/realme-8-megaguide/wiki/System-Font-Changer)
 
 ## (ʙᴇᴛᴀ) [Knowledge Base](https://github.com/driedpampas/realme-8-megaguide/wiki/(%CA%99%E1%B4%87%E1%B4%9B%E1%B4%80)-Knowledge-Base)
