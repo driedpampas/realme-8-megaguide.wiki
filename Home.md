@@ -9,5 +9,6 @@ Welcome to the realme-8-megaguide wiki!
 - [Restricted setting error](https://github.com/driedpampas/realme-8-megaguide/wiki/Restricted-setting-error)
 - [Changing the boot logo](https://github.com/driedpampas/realme-8-megaguide/wiki/Changing-boot-logo)
 - [Changing system fonts](https://github.com/driedpampas/realme-8-megaguide/wiki/Changing-system-fonts)
+- [Updating a Custom ROM](https://github.com/driedpampas/realme-8-megaguide/wiki/Updating-a-Custom-ROM)
 
 ## (ʙᴇᴛᴀ) [Knowledge Base](https://github.com/driedpampas/realme-8-megaguide/wiki/(%CA%99%E1%B4%87%E1%B4%9B%E1%B4%80)-Knowledge-Base)
