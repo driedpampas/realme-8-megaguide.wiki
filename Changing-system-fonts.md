@@ -1,5 +1,5 @@
 # Prerequisites
-- [System Font Changer](https://mega.nz/file/1LFGCLIY#A4kFiEobo-aBZZIEdgwUgomlqkNey6LaMA2C9iNE5T8)
+- [System Font Changer](https://mega.nz/file/1LFGCLIY#A4kFiEobo-aBZZIEdgwUgomlqkNey6LaMA2C9iNE5T8) - by [Ashborn](t.me/Ripper_Hybrid)
 - Any font file 
 
 ## Here's a video tutorial of steps 1 and 2 courtesy of AshBorn:
@@ -10,6 +10,4 @@
 ## 2. Go into or extract the zip file and go to /system/fonts and copy and replace the files there. Rezip the extracted files if you extracted them.
 
 ## 3. Flash the zip file with Magisk Manager or KernelSU and if everything worked you will see
-<img src="https://files.catbox.moe/jnpedt.jpg" height=400>
-
-#### By AshBorn
+<img src="https://files.catbox.moe/jnpedt.jpg" height=400
