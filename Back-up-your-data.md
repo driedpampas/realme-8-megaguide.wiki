@@ -20,6 +20,8 @@
 ## 4. After the command finishes, check the folder to make sure the backup was made to the correct location and that there are *51 files*
 <img src="https://i.imgur.com/HL49pJa.png" width=400>
 
+## To flash the entire backup back to your device use 'python mtk wl (folder name)' in a command prompt. To only flash some files use 
+
 # ❗ A preloader file will be backed up inside `mtk client` folder. Keep that file as safe as possible, as it's crucial to restoring the firmware.
 
 # ❗ DO NOT FLASH SOMEONE ELSE'S FIRMWARE FILES
