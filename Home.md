@@ -1,6 +1,6 @@
 Welcome to the realme-8-megaguide wiki!
 
-# Check out the [FAQ (Frequently Asked Questions)](https://github.com/driedpampas/realme-8-megaguide/wiki/FAQ)
+# [Check out the FAQ (Frequently Asked Questions)](https://github.com/driedpampas/realme-8-megaguide/wiki/FAQ)
 
 # More [EXTRAS]
 - [Back up your data](https://github.com/driedpampas/realme-8-megaguide/wiki/Back-up-your-data)
