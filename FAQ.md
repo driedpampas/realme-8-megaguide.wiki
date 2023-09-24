@@ -4,9 +4,9 @@
 - If you click download, but there is no progress, go to `Options > Option > Connection` and try another COM port. If still no progress, go back to `Options > Option > General` and untick `Storage Life Cycle Check`.
 
 ### 2. I patched my lk, but the phone still says `fastboot_verify_fail`
-- Use local method 
-**AND / OR**
 - Use command `python mtk r lk2 lk.bin` in *step 4*
+
+- Use [local method](https://github.com/driedpampas/realme-8-megaguide/wiki/Patching-LK-(alternative-method))
 
 ### 3. I can't reboot to fastboot using `adb reboot bootloader`.
 - Try to access fastboot by turning the phone off and holding **Power and Volume Down** 
