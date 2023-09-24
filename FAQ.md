@@ -5,7 +5,7 @@
 
 ### 2. I patched my lk, but the phone still says `fastboot_verify_fail`
 - Use command `python mtk r lk2 lk.bin` in *step 4*
-
+- #### AND / OR
 - Use [local method](https://github.com/driedpampas/realme-8-megaguide/wiki/Patching-LK-(alternative-method))
 
 ### 3. I can't reboot to fastboot using `adb reboot bootloader`.
