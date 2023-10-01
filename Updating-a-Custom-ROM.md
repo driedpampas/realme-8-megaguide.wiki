@@ -3,7 +3,7 @@
 ## Prerequisites:
 - excluding `recovery image` and `vbmeta` the prerequisites remain the same: [`Prerequisites`](https://github.com/driedpampas/realme-8-megaguide?tab=readme-ov-file#prerequisites-1)
 
-### 1. Rreboot to recovery mode with the command `fastboot reboot recovery` 
+### 1. Connect your phone to your PC amd allow USB Debugging. Reboot to recovery mode with `abd reboot recovery` 
 <p align="center"><img src="https://i.imgur.com/1zwXUmj.png"></p>
 
 ### 2. In recovery, go to `Factory reset > Format cache partition` and hit `Yes`. Go back and select `Apply update > Apply from ADB`. You should see this when running `adb devices`:
@@ -14,4 +14,4 @@
 
 ### You might need to sideload GApps again
 
-### 4. [Optional] If you were using KSU you'll need to reflash it. In recovery select `Apply update > Apply from ADB` and run `adb sideload kernelsu.zip`.
+### 4. If you were using KSU you'll need to reflash it. After the update sideload finishes run `adb sideload kernelsu.zip` (replace *kernelsu.zip* with the filename of your kernelsu flashable zip).
