@@ -1,1 +1,1 @@
-© 2023 [(@driedpampas)](github.com/driedpampas) and [others](https://github.com/driedpampas/realme-8-megaguide#special-thanks--credits)
+© 2023 [@driedpampas](github.com/driedpampas) and [others](https://github.com/driedpampas/realme-8-megaguide#special-thanks--credits)
