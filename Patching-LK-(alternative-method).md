@@ -4,10 +4,10 @@
 3. Make sure your phone is powered off, hold down both **Vol+, Vol-** and connect the usb cable.
 4. Run  the command `python mtk r lk lk.bin`. There will now be a `lk.bin` file in **MTK Client** folder.
 	<p align="center"><img src="https://i.imgur.com/gL4Qpc2.png" height=500 ></p>
-5. Download [oplus-unlock](https://github.com/R0rt1z2/oplus-unlock/archive/refs/heads/master.zip) and extract it. Navigate to the `oplus_unlock folder`. It should contain a file `main.py`
+5. Download [lkpatcher](https://codeload.github.com/R0rt1z2/lkpatcher/zip/refs/heads/main) and extract it. Navigate to the `lkpatcher folder`. It should contain a file `main.py`
 	<p align="center"><img src="https://i.ibb.co/r68tF52/Screenshot-from-2023-08-02-16-29-59.png" height=500 ></p>
  	<p align="center"><img src="https://i.ibb.co/R9VhQPn/Screenshot-from-2023-08-02-16-30-22.png" height=500 ></p>
-6. Move `lk.bin` to **oplus_unlock folder**. Open the console in **oplus_unlock** folder
+6. Move `lk.bin` to **lkpatcher folder**. Open the console in **lkpatcher** folder
    <p align="center"><img src="https://i.imgur.com/RJtobaI.png"></p>
 7. Run command `python main.py lk.bin -o lk-patched.bin`. A `lk-patched.bin` file will be created. Move it to **MTK Client** folder. **❗ If you get errors, use command `python mtk r lk2 lk.bin` in *step 4***
 	<p align="center"><img src="https://i.ibb.co/9rc1cKF/Untitled.jpg" alt="Untitled" height=700 ></p>
