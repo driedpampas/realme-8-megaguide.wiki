@@ -45,7 +45,7 @@
 
 ## Prereq
 - Ofox recovery
-- [Backup zip](https://mega.nz/file/6kEE3Iia#AL5wKPioDe_kBS3m4WyBzNmClbE8rD0hNHO6jyoFzXw)
+- Backup zip: [Mega.nz](https://mega.nz/file/6kEE3Iia#AL5wKPioDe_kBS3m4WyBzNmClbE8rD0hNHO6jyoFzXw) | [Google Drive](https://drive.google.com/uc?id=1wTrXa53Xh-AoKKkjhBgBTx5P7KO7dLDy&export=download)
 
 1. Download the zip file to your phone
 2. Reboot to recovery with `adb reboot recovery`
