@@ -6,7 +6,7 @@
 
 * * *
 > [!IMPORTANT]
-> ## If you have installed OrangeFox recovery already you may follow [Method 2]()
+> ## If you have installed OrangeFox recovery already you may follow [Method 2](#method-2-ofox-only)
 * * *
 
 > [!TIP]
