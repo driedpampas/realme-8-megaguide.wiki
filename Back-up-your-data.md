@@ -1,10 +1,9 @@
-# This method makes a backup of entire partitions in case you brick the device or want to restore stock firmware.
+# This method makes a _firmware_ backup in case there is a need for restore or the system is bricked.
 
 >[!WARNING]
 > ### ❗ PERSONAL DATA IS NOT BACKED UP USING THIS METHOD. 
 > ### Use GDrive, another cloud service, or transfer your personal data to a physical media, wherever you feel it is safe.
 
-* * *
 > [!IMPORTANT]
 > ## If you have installed OrangeFox recovery already you may follow [Method 2](#method-2-ofox-only)
 * * *
