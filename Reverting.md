@@ -6,7 +6,7 @@
 * * *
 
 ## Contents
-1. Flashing stock firmware
+1. [Flashing stock firmware](https://github.com/driedpampas/realme-8-megaguide/wiki/Reverting#flashing-stock-rui-3)
 2. Locking bootloader
 
 ## Flashing stock RUI 3
