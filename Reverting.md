@@ -5,6 +5,12 @@
 
 ## Flashing stock RUI 3
 
+* * *
+
+## Contents
+1. Flashing stock firmware
+2. Locking bootloader
+
 1. Open the console in [MTK Client's](https://github.com/bkerler/mtkclient/archive/refs/heads/main.zip) folder
 
 ![](https://i.imgur.com/RJtobaI.png)
