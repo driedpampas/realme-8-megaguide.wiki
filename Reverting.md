@@ -1,5 +1,8 @@
 ### Use this to revert to stock RealmeUI 3 and lock the bootloader.
 
+> [!Tip]
+> ### You will lose any personal data on the device. Make sure to have a backup before continuing.
+
 ## Flashing stock RUI 3
 
 1. Open the console in [MTK Client's](https://github.com/bkerler/mtkclient/archive/refs/heads/main.zip) folder
