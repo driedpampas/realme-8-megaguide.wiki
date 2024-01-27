@@ -17,11 +17,13 @@
 - [Python from Microsoft Store](https://apps.microsoft.com/store/detail/python-310/9PJPW5LDXLZ5)
 - [MTK Client archive](https://github.com/bkerler/mtkclient/archive/refs/heads/main.zip)
 
-1. Install python, USB2SER (find the `cdc-acm.inf` file, right click and press `Install`) and USBdk
+* Install python, USB2SER (find the `cdc-acm.inf` file, right click and press `Install`) and USBdk
 
-2. Run `pip3 install -r requirements.txt` in a cmd in `MTK Client's folder to install all required dependencies. Prepare a folder in which to store backed up partitions.
+* Run `pip3 install -r requirements.txt` in a cmd in `MTK Client's folder to install all required dependencies. 
 
-3. Turn your phone off, hold volume buttons, run this command `python mtk rl --skip userdata "<full path to store the backup files>" ` and connect your phone to your computer (Replace `<full path to store the backup files>` with the path of the folder you made in Step 2). If you want to back up specific partitions, use this command `python mtk r partition-name partition-name.img` (replace `partition-name` with the partition you want to back up. For example, for `boot` it would be `python mtk r boot boot.img`)
+1. Prepare a folder in which to store backed up partitions.
+
+2. Turn your phone off, hold volume buttons, run this command `python mtk rl --skip userdata "<folder path to store the backup files>" ` and connect your phone to your computer (Replace `<folder path to store the backup files>` with the path of the folder you made before). If you want to back up specific partitions, use this command `python mtk r partition-name partition-name.img` (replace `partition-name` with the partition you want to back up. For example, for `boot` it would be `python mtk r boot boot.img`)
 
 ![](https://i.imgur.com/wBPSBxg.png)
 
@@ -29,7 +31,7 @@
 
 ![](https://i.imgur.com/PTG4sik.png)
 
-4. After the command finishes, check the folder to make sure the backup was made to the correct location and that there are *51 files*
+2. After the command finishes, check the folder to make sure the backup was made to the correct location and that there are *51 files*
 
 ![](https://i.imgur.com/HL49pJa.png)
 
