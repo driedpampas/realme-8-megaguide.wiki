@@ -17,13 +17,17 @@
 - [Python from Microsoft Store](https://apps.microsoft.com/store/detail/python-310/9PJPW5LDXLZ5)
 - [MTK Client archive](https://github.com/bkerler/mtkclient/archive/refs/heads/main.zip)
 
+* * *
+
 * Install python, USB2SER (find the `cdc-acm.inf` file, right click and press `Install`) and USBdk
 
 * Run `pip3 install -r requirements.txt` in a cmd in `MTK Client's folder to install all required dependencies. 
 
-1. Prepare a folder in which to store backed up partitions.
+1. Prepare a folder in which to store backed up partitions. For this example we'll use `firmware-backup`.
 
-2. Turn your phone off, hold volume buttons, run this command `python mtk rl --skip userdata "<folder path to store the backup files>" ` and connect your phone to your computer (Replace `<folder path to store the backup files>` with the path of the folder you made before). If you want to back up specific partitions, use this command `python mtk r partition-name partition-name.img` (replace `partition-name` with the partition you want to back up. For example, for `boot` it would be `python mtk r boot boot.img`)
+2. Turn your phone off, hold volume buttons, run this command `python mtk rl --skip userdata "firmware-backup" ` and connect your phone to your computer. 
+
+* If you want to back up specific partitions, use this command `python mtk r partition-name partition-name.img` (for example, for `boot` it would be `python mtk r boot boot.img`)
 
 ![](https://i.imgur.com/wBPSBxg.png)
 
@@ -39,7 +43,7 @@
 
 >[!CAUTION]
 > ## ❗ A preloader file will be backed up inside `mtk client` folder. Keep that file as safe as possible, as it's crucial to restoring the firmware.
-> ## ❗ DO NOT FLASH SOMEONE ELSE'S FIRMWARE FILES (EXCEPT ONES SPECIFICALLY PROVIDED FOR THAT PURPOSE AND FOR THESE EXCLUDE `cdt_engineering` AND `opporeserve2`)
+> ## ❗ ONLY FLASH YOUR OWN FIRMWARE OR THE FIRMWARE PROVIDED IN THE GUIDE (exclude `cdt_engineering` AND `opporeserve2` for those)
 
 > [!TIP]
 > # Method 2 (OFOX ONLY)
