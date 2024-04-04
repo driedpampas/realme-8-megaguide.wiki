@@ -1,5 +1,7 @@
 [**FAQ**](https://github.com/driedpampas/realme-8-megaguide/wiki/FAQ)
 
+[**OrangeFox formatting information**](https://github.com/driedpampas/realme-8-megaguide/wiki/OrangeFox-formatting)
+
 **Table of contents**
 - ɴᴇᴡ [Reverting to stock](https://github.com/driedpampas/realme-8-megaguide/wiki/Reverting)
 - [Back up your data](https://github.com/driedpampas/realme-8-megaguide/wiki/Back-up-your-data)
