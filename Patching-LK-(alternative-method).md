@@ -2,13 +2,9 @@
 2. Open the console again in `MTK Client` folder
    <p align="center"><img src="https://i.imgur.com/RJtobaI.png"></p>
 3. Make sure your phone is powered off, hold down both **Vol+, Vol-** and connect the usb cable.
-4. Run  the command `python mtk r lk lk.bin`. There will now be a `lk.bin` file in **MTK Client** folder.
+4. Run `python mtk r lk lk.bin`. There will now be a `lk.bin` file in **MTK Client** folder.
 	<p align="center"><img src="https://i.imgur.com/gL4Qpc2.png" height=500 ></p>
-5. Download [lkpatcher](https://codeload.github.com/R0rt1z2/lkpatcher/zip/refs/heads/master) and extract it. Navigate to the `lkpatcher folder`. It should contain a file `main.py`
-	<p align="center"><img src="https://i.ibb.co/r68tF52/Screenshot-from-2023-08-02-16-29-59.png" height=500 ></p>
- 	<p align="center"><img src="https://i.ibb.co/R9VhQPn/Screenshot-from-2023-08-02-16-30-22.png" height=500 ></p>
-6. Move `lk.bin` to **lkpatcher folder**. Open the console in **lkpatcher** folder
-   <p align="center"><img src="https://i.imgur.com/RJtobaI.png"></p>
-7. Run command `python main.py lk.bin -o lk-patched.bin`. A `lk-patched.bin` file will be created. Move it to **MTK Client** folder. **❗ If you get errors, use command `python mtk r lk2 lk.bin` in *step 4***
+5. Ensure you have pip installed. Run `pip3 install --upgrade git+https://github.com/R0rt1z2/lkpatcher` to install lkpatcher
+6. In a terminal in the folder where lk.bin is located, run `python -m lkpatcher lk.bin -o patched.bin`. A `patched.bin` file will be created. Move it to **MTK Client** folder. **❗ If you get errors, use command `python mtk r lk2 lk.bin` in *step 4***
 	<p align="center"><img src="https://i.ibb.co/9rc1cKF/Untitled.jpg" alt="Untitled" height=700 ></p>
-8. Run command `python mtk w lk lk-patched.bin`<br>
+8. Run command `python mtk w lk lk-patched.bin`
