@@ -11,4 +11,4 @@
 - [Changing the boot logo](https://github.com/driedpampas/realme-8-megaguide/wiki/Changing-boot-logo)
 - [Changing system fonts](https://github.com/driedpampas/realme-8-megaguide/wiki/Changing-system-fonts)
 - [Updating a Custom ROM](https://github.com/driedpampas/realme-8-megaguide/wiki/Updating-a-Custom-ROM)
-- [Patching LK locally](https://github.com/driedpampas/realme-8-megaguide/wiki/Patching-LK-(alternative-method))
+- [Patching LK locally](https://github.com/driedpampas/realme-8-megaguide/wiki/Patching-LK-(local))
