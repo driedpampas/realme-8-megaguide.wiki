@@ -1,7 +1,6 @@
 # Only for rooted devices
 ## Magisk
-- install LSposed using Magisk Manager
-- activate zygisk
+- install LSposed using Magisk Manager and enable Zygisk in settings
 - install the [Pixelify apk](https://github.com/BaltiApps/Pixelify-Google-Photos/releases/download/v4.1/pixelify_gphotos_v4.1.apk) (don't forget to allow root access) and choose `Pixel XL` for unlimited original quality
 
 ## KernelSU
